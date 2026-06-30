@@ -1,0 +1,19 @@
+body { font-family: 'Segoe UI', Arial, sans-serif; background: #f4f6f9; color: #333; padding: 20px; }
+.container { max-width: 700px; margin: 0 auto; background: white; padding: 30px; border-radius: 8px; box-shadow: 0 4px 15px rgba(0,0,0,0.05); }
+label { font-weight: bold; display: block; margin-top: 15px; margin-bottom: 5px; }
+input, textarea { width: 100%; padding: 10px; margin-bottom: 10px; border: 1px solid #ccc; border-radius: 4px; box-sizing: border-box; }
+button { width: 100%; background: #007bff; color: white; border: none; padding: 12px; font-size: 16px; border-radius: 4px; cursor: pointer; transition: 0.2s; }
+button:hover { background: #0056b3; }
+.hidden { display: none; }
+#loading { margin-top: 15px; font-style: italic; color: #666; text-align: center; }
+.score-card { text-align: center; background: #e9ecef; padding: 15px; border-radius: 8px; margin: 15px 0; }
+.score { font-size: 32px; font-weight: bold; color: #28a745; }
+ul { padding-left: 20px; }
+li { margin-bottom: 5px; }
+
+/* Filter settings to dynamically strip dashboard components for layout prints */
+@media print {
+    body { background: white; }
+    #uploadForm, #downloadBtn, h1, p:first-of-type { display: none; }
+    .container { box-shadow: none; padding: 0; }
+}
